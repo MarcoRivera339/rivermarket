@@ -1,20 +1,33 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 void main() {
-  runApp(const MainApp());
+  runApp(Rivermarket());
 }
 
-class MainApp extends StatelessWidget {
-  const MainApp({super.key});
+class Rivermarket extends StatelessWidget {
+  const Rivermarket({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
-      home: Scaffold(
-        body: Center(
-          child: Text('Hello World!'),
-        ),
-      ),
+    return MaterialApp(
+      //rutas
+      routes: {
+        // "/login":(context)=>LoginScreen(),
+        // "/registro":(context)=>RegistroScreen(),
+        // "/guardar":(context)=>GuardarScreen(),
+        // "/leer":(context)=>LeerScreen(),
+      },
+      home: Cuerpo(),
     );
+  }
+}
+
+class Cuerpo extends StatelessWidget {
+  const Cuerpo({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(appBar: AppBar(title: Text("Rivermarket")));
   }
 }
